@@ -1,0 +1,11 @@
+module Base {
+    sound fz-template-intro-music {
+		category = LifeRP, loop = false, is3D = true,
+		clip { file = media/sound/fz-template-intro-music.mp3, distanceMax = 10, reverbFactor = 0.1, volume = 0.5, }
+	}
+	
+    sound fz-template-mainmenu-music {
+		category = LifeRP, loop = false, is3D = true,
+		clip { file = media/sound/fz-template-mainmenu-music.mp3, distanceMax = 10, reverbFactor = 0.1, volume = 0.5, }
+	}
+}

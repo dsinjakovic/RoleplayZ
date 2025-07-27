@@ -1,0 +1,5 @@
+UI_EN = {
+    UI_Intro1 = "Welcome to FrameworkZ",
+    UI_Intro2 = "A roleplaying gamemode awaits",
+    UI_Intro3 = "Your story begins"
+}

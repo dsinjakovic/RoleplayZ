@@ -1,0 +1,8 @@
+version=1
+id=3535821814
+title=[FZ] Template Gamemode
+description=[h1]THIS IS A TEMPLATE GAMEMODE FOR DEVELOPERS[/h1]
+description=
+description=[h1]IT REQUIRES FrameworkZ TO OPERATE[/h1]
+tags=Build 41;Multiplayer
+visibility=public
