@@ -15,6 +15,7 @@ end
 function WelcomePlugin:OnCharacterLoad(character)
     -- Track login count for this character
     local loginCount = character.CustomData.loginCount or 0
+    print("THIS IS A TEST IS THIS FUNCTION WORKING??")
     character.CustomData.loginCount = loginCount + 1
 
     -- Welcome message based on login count
